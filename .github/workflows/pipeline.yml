@@ -1,0 +1,20 @@
+name: DevOps Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Show project files
+        run: ls -R
+
+      - name: Confirm pipeline is working
+        run: echo "Pipeline is running successfully"
